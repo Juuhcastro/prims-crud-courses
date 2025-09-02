@@ -1,0 +1,21 @@
+{
+  "name": "prisma-crud-courses",
+  "version": "1.0.0",
+  "description": "CRUD com Prisma Client via scripts",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "migrate": "npx prisma migrate dev",
+    "studio": "npx prisma studio",
+    "create": "node src/Courses/create.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "prisma": "^6.15.0"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.15.0"
+  }
+}
